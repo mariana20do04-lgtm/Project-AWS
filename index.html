@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio pessoal para apresentar projetos, habilidades e contato profissional.">
+  <title>Seu Nome | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">
+        <span class="brand-mark" aria-hidden="true">SN</span>
+        <span data-editable="brand">Seu Nome</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" data-menu>
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Alternar tema">
+          <span aria-hidden="true">◐</span>
+        </button>
+        <button class="edit-button" type="button" data-edit-toggle>Editar</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero-section">
+      <div class="hero-grid">
+        <aside class="profile-card" aria-label="Resumo do perfil">
+          <div class="avatar-ring">
+            <div class="avatar" data-editable="avatar">SN</div>
+          </div>
+          <h1 data-editable="name">Seu Nome Completo</h1>
+          <p class="username" data-editable="username">@seuusuario</p>
+          <p class="profile-bio" data-editable="shortBio">Desenvolvedor em formação, criando projetos web simples, úteis e bem apresentados.</p>
+
+          <div class="profile-meta">
+            <span data-editable="location">Brasil</span>
+            <span data-editable="availability">Disponível para oportunidades</span>
+          </div>
+
+          <div class="profile-actions">
+            <a class="primary-button" href="#contato">Entrar em contato</a>
+            <a class="secondary-button" data-editable-link="github" href="https://github.com/seuusuario" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </aside>
+
+        <section class="hero-content" aria-labelledby="hero-title">
+          <p class="eyebrow">Portfólio pessoal</p>
+          <h2 id="hero-title" data-editable="headline">Construo interfaces limpas e projetos que mostram evolução de verdade.</h2>
+          <p class="lead" data-editable="lead">Use este espaço para resumir quem você é, o que está estudando e que tipo de problema gosta de resolver. Pense nisso como sua apresentação rápida para recrutadores, clientes ou colegas de tecnologia.</p>
+
+          <div class="status-board" aria-label="Indicadores do portfólio">
+            <div>
+              <strong data-editable="statOne">6+</strong>
+              <span>projetos publicados</span>
+            </div>
+            <div>
+              <strong data-editable="statTwo">12</strong>
+              <span>meses estudando</span>
+            </div>
+            <div>
+              <strong data-editable="statThree">100%</strong>
+              <span>foco em evoluir</span>
+            </div>
+          </div>
+
+          <div class="repo-strip" aria-label="Destaque estilo GitHub">
+            <div class="repo-header">
+              <span class="repo-dot"></span>
+              <strong data-editable="featuredRepo">portfolio-pessoal</strong>
+              <span class="repo-pill">Public</span>
+            </div>
+            <p data-editable="featuredText">Site estático com HTML, CSS e JavaScript puro, hospedado na AWS com S3 e CloudFront.</p>
+            <div class="repo-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>AWS</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="content-section" id="sobre">
+      <div class="section-heading">
+        <p class="eyebrow">Sobre mim</p>
+        <h2>Uma apresentação direta, humana e profissional.</h2>
+      </div>
+      <div class="about-layout">
+        <article class="readme-panel">
+          <div class="panel-title">
+            <span></span>
+            <strong>README.md</strong>
+          </div>
+          <div class="markdown-copy">
+            <h3 data-editable="aboutTitle">Olá, eu sou uma pessoa em construção constante.</h3>
+            <p data-editable="aboutOne">Escreva aqui uma descrição sobre você: sua área, seus estudos, seus objetivos e o tipo de projeto que quer construir. Seja específico sobre sua jornada.</p>
+            <p data-editable="aboutTwo">Você também pode falar sobre suas experiências, cursos, desafios que superou e tecnologias que mais gosta de praticar.</p>
+          </div>
+        </article>
+
+        <aside class="timeline-card">
+          <h3>Agora estudando</h3>
+          <ul>
+            <li><span></span><p data-editable="learningOne">HTML semântico e acessibilidade</p></li>
+            <li><span></span><p data-editable="learningTwo">CSS responsivo e layouts modernos</p></li>
+            <li><span></span><p data-editable="learningThree">JavaScript para interações reais</p></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section" id="habilidades">
+      <div class="section-heading">
+        <p class="eyebrow">Habilidades</p>
+        <h2>Tecnologias e práticas que aparecem nos meus projetos.</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <span class="skill-icon">01</span>
+          <h3 data-editable="skillOneTitle">Frontend</h3>
+          <p data-editable="skillOneText">HTML, CSS, JavaScript, responsividade e criação de páginas estáticas bem organizadas.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">02</span>
+          <h3 data-editable="skillTwoTitle">Versionamento</h3>
+          <p data-editable="skillTwoText">Git, GitHub, commits claros e publicação de projetos para mostrar evolução.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">03</span>
+          <h3 data-editable="skillThreeTitle">Cloud</h3>
+          <p data-editable="skillThreeText">Deploy estático com Amazon S3, distribuição com CloudFront e domínio personalizado.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="projetos">
+      <div class="section-heading">
+        <p class="eyebrow">Projetos</p>
+        <h2>Repositórios que mostram o que eu sei construir.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline">
+            <h3 data-editable="projectOneTitle">Landing Page Responsiva</h3>
+            <span>Public</span>
+          </div>
+          <p data-editable="projectOneText">Página criada com HTML e CSS para apresentar um serviço, produto ou marca pessoal.</p>
+          <div class="language-row"><span class="language-dot html"></span>HTML/CSS</div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline">
+            <h3 data-editable="projectTwoTitle">Calculadora Web</h3>
+            <span>Public</span>
+          </div>
+          <p data-editable="projectTwoText">Projeto com JavaScript puro para treinar eventos, funções e manipulação do DOM.</p>
+          <div class="language-row"><span class="language-dot js"></span>JavaScript</div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline">
+            <h3 data-editable="projectThreeTitle">Portfólio AWS</h3>
+            <span>Public</span>
+          </div>
+          <p data-editable="projectThreeText">Site estático publicado no Amazon S3 e entregue com CloudFront.</p>
+          <div class="language-row"><span class="language-dot cloud"></span>AWS</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2 data-editable="contactTitle">Vamos conversar sobre projetos, estudos ou oportunidades.</h2>
+        <p data-editable="contactText">Edite este texto com sua melhor chamada para contato. Pode ser algo simples, direto e profissional.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="primary-button" data-editable-link="email" href="mailto:seuemail@email.com">Enviar e-mail</a>
+        <a class="secondary-button" data-editable-link="linkedin" href="https://linkedin.com/in/seuperfil" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Feito com HTML, CSS e JavaScript puro.</p>
+    <button type="button" data-reset-content>Restaurar textos originais</button>
+  </footer>
+
+  <div class="edit-toast" role="status" aria-live="polite" data-toast>Modo edição ativado. Clique nos textos para alterar.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
