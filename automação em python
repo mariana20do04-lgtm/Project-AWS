@@ -1,0 +1,25 @@
+#bibliotecas  = pacotes de código 
+#pip install pyautogui -> instalação da biblioteca pyautogui
+#passo a passo do seu programa 
+#passo 1 : entrar no sistema da empresa 
+#passo 2 : fazer login 
+#passo 3 : abrir a base de dados 
+#passo 4 : cadastrar 1 produto 
+#passo 5 : repetir o passo 4 até acabar a lista de produtos 
+
+#pyautogui clicl-> clica
+#pyautogui write -> escreve
+#pyautogui press -> aperta uma tecla
+#pyautogui hotkey -> aperta um atalho de teclas
+#pyautogui.PAUSE = 1 #tempo de espera entre cada comando
+
+import pyautogui
+#passo 1 : entrar no sistema da empresa
+pyautogui.press("win")
+pyautogui.write("google chrome")
+pyautogui.press("enter")
+
+# entrar no site (hashtagtreinamentos.com/curso-python)
+pyautogui.write("hashtagtreinamentos.com/curso-python")
+pyautogui.press("enter")
+
